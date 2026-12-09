@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+public/ort/
+.env*
+!.env.example
+*.log
+coverage/
+reports/
